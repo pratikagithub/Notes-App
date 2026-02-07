@@ -1,0 +1,31 @@
+{
+  "name": "notes-app-backend",
+  "version": "1.0.0",
+  "description": "Collaborative notes app backend with SOLID principles",
+  "main": "app-solid.js",
+  "scripts": {
+    "start": "node app-solid.js",
+    "dev": "nodemon app-solid.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "notes",
+    "collaborative",
+    "real-time",
+    "websocket",
+    "solid-principles"
+  ],
+  "author": "Notes App Team",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "cors": "^2.8.5",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "express-validator": "^7.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
